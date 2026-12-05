@@ -24,6 +24,7 @@ Then open http://localhost:3000 (it redirects to `/en` or `/fr`).
 | `npm run lint` | ESLint |
 | `npm run typecheck` | TypeScript, no emit |
 | `npm test` | Vitest unit tests |
+| `npm run k8s:*` | Deploy commands, see [deploy/README.md](deploy/README.md) |
 
 ## Where things are
 
@@ -37,6 +38,8 @@ Then open http://localhost:3000 (it redirects to `/en` or `/fr`).
 
 ## Deploying
 
-`NEXT_OUTPUT=standalone npm run build` produces `.next/standalone` for a container image. Without the variable, the build is a normal Next.js build.
+CI (`.github/workflows/ci.yml`) runs lint, typecheck, tests and a build on every pull request and push. It also builds the arm64 container image (`Dockerfile`) and smoke-tests it (`scripts/smoke-test.sh`). On main, once the repository variable `DEPLOY` is `true`, it pushes the image to GHCR. A follower next to the Kubernetes cluster picks up each new image and rolls it out. See [deploy/README.md](deploy/README.md).
+
+`NEXT_OUTPUT=standalone npm run build` produces `.next/standalone`, which the image runs. Without the variable, the build is a normal Next.js build.
 
 Point health checks at `/version`: `/` answers with a redirect, not a 200.
