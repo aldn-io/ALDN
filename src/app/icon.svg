@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9">
+  <rect width="9" height="9" rx="1.2" fill="#f4f4f1"/>
+  <g fill="#ff4f1f">
+    <rect x="3.05" y="1.05" width=".9" height=".9"/><rect x="4.05" y="1.05" width=".9" height=".9"/><rect x="5.05" y="1.05" width=".9" height=".9"/>
+    <rect x="2.05" y="2.05" width=".9" height=".9"/><rect x="6.05" y="2.05" width=".9" height=".9"/>
+    <rect x="2.05" y="3.05" width=".9" height=".9"/><rect x="6.05" y="3.05" width=".9" height=".9"/>
+    <rect x="2.05" y="4.05" width=".9" height=".9"/><rect x="3.05" y="4.05" width=".9" height=".9"/><rect x="4.05" y="4.05" width=".9" height=".9"/><rect x="5.05" y="4.05" width=".9" height=".9"/><rect x="6.05" y="4.05" width=".9" height=".9"/>
+    <rect x="2.05" y="5.05" width=".9" height=".9"/><rect x="6.05" y="5.05" width=".9" height=".9"/>
+    <rect x="2.05" y="6.05" width=".9" height=".9"/><rect x="6.05" y="6.05" width=".9" height=".9"/>
+    <rect x="2.05" y="7.05" width=".9" height=".9"/><rect x="6.05" y="7.05" width=".9" height=".9"/>
+  </g>
+</svg>
