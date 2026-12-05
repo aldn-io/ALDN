@@ -2,7 +2,7 @@ import type { Locale } from "./config";
 
 const en = {
   meta: {
-    description: "Projects by ALDN, spelled in Conway's Game of Life.",
+    description: "Projects by ALDN. Just a dev who's developing.",
   },
   /** How this language presents itself in the switch shown on the other language's page. */
   switcher: {
@@ -37,7 +37,7 @@ export type Dictionary = typeof en;
 
 const fr: Dictionary = {
   meta: {
-    description: "Les projets d'ALDN, écrits dans le jeu de la vie de Conway.",
+    description: "Les projets d'ALDN. Juste un dev qui dev.",
   },
   switcher: {
     short: "FR",
