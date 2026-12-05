@@ -41,6 +41,15 @@ export const projects: Project[] = [
     github: "https://github.com/aldn-io/Coffee",
   },
   {
+    name: "Portfolio",
+    description: {
+      en: "My path, my studies, my projects.",
+      fr: "Mon parcours, mes formations, mes projets.",
+    },
+    url: "https://portfolio.aldn.io",
+    github: "https://github.com/aldn-io/Portfolio",
+  },
+  {
     name: { en: "This site", fr: "Ce site" },
     description: {
       en: "The code behind aldn.io.",
