@@ -16,7 +16,8 @@ const en = {
   },
   projects: {
     label: "Projects",
-    github: "GitHub",
+    /** The GitHub icon's label; {name} is the project. */
+    github: "{name} on GitHub",
   },
   life: {
     wake: "Bring ALDN to life",
@@ -50,7 +51,7 @@ const fr: Dictionary = {
   },
   projects: {
     label: "Projets",
-    github: "GitHub",
+    github: "{name} sur GitHub",
   },
   life: {
     wake: "Donner vie à ALDN",
