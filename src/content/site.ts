@@ -41,6 +41,15 @@ export const projects: Project[] = [
     github: "https://github.com/aldn-io/Coffee",
   },
   {
+    name: "Fastoche",
+    description: {
+      en: "One phone, your friends, way too many questions.",
+      fr: "Un téléphone, tes potes, beaucoup trop de questions.",
+    },
+    url: "https://fastoche.aldn.io",
+    github: "https://github.com/aldn-io/Fastoche",
+  },
+  {
     name: "Portfolio",
     description: {
       en: "My path, my studies, my projects.",
