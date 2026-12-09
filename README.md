@@ -43,3 +43,11 @@ CI (`.github/workflows/ci.yml`) runs lint, typecheck, tests and a build on every
 `NEXT_OUTPUT=standalone npm run build` produces `.next/standalone`, which the image runs. Without the variable, the build is a normal Next.js build.
 
 Point health checks at `/version`: `/` answers with a redirect, not a 200.
+
+## License
+
+The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE): you can read, use and change it for any non-commercial purpose, but not for commercial use.
+
+If you use it, please credit Antonin Laudon ([aldn.io](https://aldn.io)).
+
+The logo and the texts on the page are all rights reserved.
