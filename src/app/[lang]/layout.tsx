@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Space_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
+import Script from "next/script";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import "../globals.css";
@@ -38,7 +39,17 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   if (!isLocale(lang)) notFound();
   return (
     <html lang={lang} className={`${sans.variable} ${mono.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        {/* Visits, in Umami. Only on the real site, and without what follows ? or # in addresses. */}
+        <Script
+          src="https://stats.aldn.io/script.js"
+          data-website-id="287fcb51-4903-4c75-9bb3-dbd213b73a2b"
+          data-domains="aldn.io"
+          data-exclude-search="true"
+          data-exclude-hash="true"
+        />
+      </body>
     </html>
   );
 }
