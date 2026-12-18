@@ -37,8 +37,8 @@ export const projects: Project[] = [
       en: "Your coffee, your settings, your recipes.",
       fr: "Ton café, tes réglages, tes recettes.",
     },
-    url: "https://coffee.aldn.io",
-    github: "https://github.com/aldn-io/Coffee",
+    url: "https://cafeotheque.aldn.io",
+    github: "https://github.com/aldn-io/Cafeotheque",
   },
   {
     name: "Fastoche",
