@@ -12,6 +12,7 @@ const en = {
   nav: {
     label: "Main",
     github: "GitHub",
+    instagram: "Instagram",
     contact: "Contact",
   },
   projects: {
@@ -47,6 +48,7 @@ const fr: Dictionary = {
   nav: {
     label: "Principal",
     github: "GitHub",
+    instagram: "Instagram",
     contact: "Contact",
   },
   projects: {
