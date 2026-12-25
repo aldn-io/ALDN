@@ -175,7 +175,7 @@ type Props = {
   t: Dictionary;
   /** The other language, for the header switch. Its label is written in that language. */
   alternate: { locale: Locale; short: string; label: string };
-  site: { domain: string; tagline: string; github: string; email?: string };
+  site: { domain: string; tagline: string; github: string; instagram: string; email?: string };
   projects: LocalizedProject[];
 };
 
@@ -401,6 +401,7 @@ export function LifeHome({ locale, t, alternate, site, projects }: Props) {
           </Link>
           <nav aria-label={t.nav.label} className={styles.nav}>
             <a href={site.github}>{t.nav.github}</a>
+            <a href={site.instagram}>{t.nav.instagram}</a>
             {site.email ? <a href={`mailto:${site.email}`}>{t.nav.contact}</a> : null}
             <Link
               href={`/${alternate.locale}`}

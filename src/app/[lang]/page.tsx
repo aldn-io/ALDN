@@ -14,7 +14,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       locale={lang}
       t={getDictionary(lang)}
       alternate={{ locale: other, ...getDictionary(other).switcher }}
-      site={{ domain: site.domain, github: site.github, email: site.email, tagline: site.tagline[lang] }}
+      site={{ domain: site.domain, github: site.github, instagram: site.instagram, email: site.email, tagline: site.tagline[lang] }}
       projects={projects.map((project) => localizeProject(project, lang))}
     />
   );

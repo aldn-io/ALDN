@@ -298,6 +298,10 @@ a.github:hover {
 
 /* Phones: a 2×2 square of buttons across the full width, counter below. */
 @media (max-width: 560px) {
+  .nav {
+    gap: 14px;
+  }
+
   .controls {
     flex-direction: column;
     align-items: stretch;

@@ -17,6 +17,7 @@ export type Site = {
   domain: string;
   tagline: Localized;
   github: string;
+  instagram: string;
   /** Shows a Contact link in the header when set. */
   email?: string;
 };
@@ -28,6 +29,7 @@ export const site: Site = {
     fr: "Juste un dev qui dev.",
   },
   github: "https://github.com/aldn-io",
+  instagram: "https://www.instagram.com/aldn.io/",
 };
 
 export const projects: Project[] = [
